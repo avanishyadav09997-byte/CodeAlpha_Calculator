@@ -5,7 +5,7 @@ A modern, responsive and user-friendly calculator built using HTML, CSS and Java
 
 ## 🚀 Live Demo
 
-Coming Soon!
+ https://avanishyadav09997-byte.github.io/CodeAlpha_Calculator/
 
 ## ✨ Features
 
