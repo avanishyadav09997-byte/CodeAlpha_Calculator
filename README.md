@@ -67,7 +67,7 @@ CodeAlpha_Calculator/
 
 **Avaneesh Yadav**
 
-GitHub: Add your GitHub profile link here.
+GitHub:  https://avanishyadav09997-byte.github.io/CodeAlpha_Calculator/
 
 ---
 
